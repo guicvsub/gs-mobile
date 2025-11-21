@@ -28,6 +28,3 @@ O aplicativo foi pensado em alinhamento com os **ODS 4 (Educação de Qualidade)
 
 * Gustavo Gouvêa Soares – RM553842 
 
-### Link do Repositório:
-
-[URL do Repositório GitHub]
